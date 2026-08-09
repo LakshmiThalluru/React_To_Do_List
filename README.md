@@ -87,13 +87,6 @@ Click **Mark Not Done** to change a completed task back to incomplete.
 
 Click the 🗑️ button to remove a task.
 
-## 📸 Screenshot
-
-Add your project screenshot here:
-
-```markdown
-![React Todo List Screenshot](./screenshot.png)
-```
 
 ## 🎯 Future Improvements
 
